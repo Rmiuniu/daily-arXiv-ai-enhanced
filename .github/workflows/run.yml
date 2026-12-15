@@ -337,3 +337,4 @@ jobs:
           curl -fsS "https://sctapi.ftqq.com/${SCT_KEY}.send" \
             --data-urlencode "title=arXiv 定时任务失败" \
             --data-urlencode "desp=查看日志: ${RUN_URL}" || true
+# keep schedule alive
